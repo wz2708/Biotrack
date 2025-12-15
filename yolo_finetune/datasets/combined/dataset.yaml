@@ -1,0 +1,5 @@
+path: /home/wz2708/samurai/yolo_finetune/datasets/combined
+train: images/train
+val: images/val
+names:
+  0: fish

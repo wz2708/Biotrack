@@ -1,0 +1,884 @@
+{
+  "tracking_accuracy": 0.4486840656315384,
+  "tracking_precision": 0.47849727546035326,
+  "tracking_recall": 0.4486840656315384,
+  "keypoint_coverage_rate": 0.8060185629791152,
+  "total_frames": 45405,
+  "total_object_frames": 181620,
+  "tracked_object_frames": 170304,
+  "correct_object_frames": 81490,
+  "total_keypoints": 885095,
+  "covered_keypoints": 713403,
+  "per_object": {
+    "1": {
+      "ta": 0.7865213082259663,
+      "kcr": 0.9406163584269102,
+      "frames_total": 45405,
+      "frames_tracked": 45104,
+      "frames_correct": 35712
+    },
+    "2": {
+      "ta": 0.29838123554674595,
+      "kcr": 0.8392941596394949,
+      "frames_total": 45405,
+      "frames_tracked": 45249,
+      "frames_correct": 13548
+    },
+    "3": {
+      "ta": 0.3607091729985684,
+      "kcr": 0.8176612525659956,
+      "frames_total": 45405,
+      "frames_tracked": 43346,
+      "frames_correct": 16378
+    },
+    "4": {
+      "ta": 0.3491245457548728,
+      "kcr": 0.6244693504117109,
+      "frames_total": 45405,
+      "frames_tracked": 36605,
+      "frames_correct": 15852
+    }
+  },
+  "per_segment": {
+    "segment_0000": {
+      "tracking_accuracy": 0.3914720600500417,
+      "tracking_precision": 0.4239105892978099,
+      "tracking_recall": 0.3914720600500417,
+      "keypoint_coverage_rate": 0.7850079539103143,
+      "total_frames": 2398,
+      "total_object_frames": 9592,
+      "tracked_object_frames": 8858,
+      "correct_object_frames": 3755,
+      "total_keypoints": 46518,
+      "covered_keypoints": 36517,
+      "per_object": {
+        "1": {
+          "ta": 0.7105921601334445,
+          "kcr": 0.9169126584476471,
+          "frames_total": 2398,
+          "frames_tracked": 2382,
+          "frames_correct": 1704
+        },
+        "2": {
+          "ta": 0.15763135946622187,
+          "kcr": 0.7991492201184419,
+          "frames_total": 2398,
+          "frames_tracked": 2398,
+          "frames_correct": 378
+        },
+        "3": {
+          "ta": 0.29774812343619683,
+          "kcr": 0.824127149557061,
+          "frames_total": 2398,
+          "frames_tracked": 2393,
+          "frames_correct": 714
+        },
+        "4": {
+          "ta": 0.3999165971643036,
+          "kcr": 0.5989388536139862,
+          "frames_total": 2398,
+          "frames_tracked": 1685,
+          "frames_correct": 959
+        }
+      }
+    },
+    "segment_0001": {
+      "tracking_accuracy": 0.5584548769371012,
+      "tracking_precision": 0.5586458452068848,
+      "tracking_recall": 0.5584548769371012,
+      "keypoint_coverage_rate": 0.8814930088892032,
+      "total_frames": 2194,
+      "total_object_frames": 8776,
+      "tracked_object_frames": 8773,
+      "correct_object_frames": 4901,
+      "total_keypoints": 42411,
+      "covered_keypoints": 37385,
+      "per_object": {
+        "1": {
+          "ta": 0.8103919781221514,
+          "kcr": 0.9489447977144964,
+          "frames_total": 2194,
+          "frames_tracked": 2194,
+          "frames_correct": 1778
+        },
+        "2": {
+          "ta": 0.3486782133090246,
+          "kcr": 0.863543219076006,
+          "frames_total": 2194,
+          "frames_tracked": 2194,
+          "frames_correct": 765
+        },
+        "3": {
+          "ta": 0.5633546034639927,
+          "kcr": 0.9103615355944837,
+          "frames_total": 2194,
+          "frames_tracked": 2194,
+          "frames_correct": 1236
+        },
+        "4": {
+          "ta": 0.5113947128532361,
+          "kcr": 0.7973642489100278,
+          "frames_total": 2194,
+          "frames_tracked": 2191,
+          "frames_correct": 1122
+        }
+      }
+    },
+    "segment_0002": {
+      "tracking_accuracy": 0.49734900875979715,
+      "tracking_precision": 0.5011614401858304,
+      "tracking_recall": 0.49734900875979715,
+      "keypoint_coverage_rate": 0.8872853706746684,
+      "total_frames": 2169,
+      "total_object_frames": 8676,
+      "tracked_object_frames": 8610,
+      "correct_object_frames": 4315,
+      "total_keypoints": 41991,
+      "covered_keypoints": 37258,
+      "per_object": {
+        "1": {
+          "ta": 0.8386353158137391,
+          "kcr": 0.965614166588588,
+          "frames_total": 2169,
+          "frames_tracked": 2169,
+          "frames_correct": 1819
+        },
+        "2": {
+          "ta": 0.3107422775472568,
+          "kcr": 0.8574114108468841,
+          "frames_total": 2169,
+          "frames_tracked": 2169,
+          "frames_correct": 674
+        },
+        "3": {
+          "ta": 0.43706777316735823,
+          "kcr": 0.880473933649289,
+          "frames_total": 2169,
+          "frames_tracked": 2169,
+          "frames_correct": 948
+        },
+        "4": {
+          "ta": 0.4029506685108345,
+          "kcr": 0.8432224306446836,
+          "frames_total": 2169,
+          "frames_tracked": 2103,
+          "frames_correct": 874
+        }
+      }
+    },
+    "segment_0003": {
+      "tracking_accuracy": 0.3800578034682081,
+      "tracking_precision": 0.39434507871907465,
+      "tracking_recall": 0.3800578034682081,
+      "keypoint_coverage_rate": 0.7394099686062013,
+      "total_frames": 2422,
+      "total_object_frames": 9688,
+      "tracked_object_frames": 9337,
+      "correct_object_frames": 3682,
+      "total_keypoints": 46506,
+      "covered_keypoints": 34387,
+      "per_object": {
+        "1": {
+          "ta": 0.7159372419488026,
+          "kcr": 0.9238454123214442,
+          "frames_total": 2422,
+          "frames_tracked": 2422,
+          "frames_correct": 1734
+        },
+        "2": {
+          "ta": 0.3278282411230388,
+          "kcr": 0.8138924184667514,
+          "frames_total": 2422,
+          "frames_tracked": 2422,
+          "frames_correct": 794
+        },
+        "3": {
+          "ta": 0.24649050371593725,
+          "kcr": 0.7349377026796382,
+          "frames_total": 2422,
+          "frames_tracked": 2292,
+          "frames_correct": 597
+        },
+        "4": {
+          "ta": 0.22997522708505366,
+          "kcr": 0.48608710680954026,
+          "frames_total": 2422,
+          "frames_tracked": 2201,
+          "frames_correct": 557
+        }
+      }
+    },
+    "segment_0004": {
+      "tracking_accuracy": 0.3409957627118644,
+      "tracking_precision": 0.37313086820447433,
+      "tracking_recall": 0.3409957627118644,
+      "keypoint_coverage_rate": 0.7508009202519942,
+      "total_frames": 2360,
+      "total_object_frames": 9440,
+      "tracked_object_frames": 8627,
+      "correct_object_frames": 3219,
+      "total_keypoints": 46509,
+      "covered_keypoints": 34919,
+      "per_object": {
+        "1": {
+          "ta": 0.5720338983050848,
+          "kcr": 0.7695784441547153,
+          "frames_total": 2360,
+          "frames_tracked": 2134,
+          "frames_correct": 1350
+        },
+        "2": {
+          "ta": 0.11228813559322035,
+          "kcr": 0.7809223425112949,
+          "frames_total": 2360,
+          "frames_tracked": 2359,
+          "frames_correct": 265
+        },
+        "3": {
+          "ta": 0.1961864406779661,
+          "kcr": 0.6124591292376528,
+          "frames_total": 2360,
+          "frames_tracked": 1781,
+          "frames_correct": 463
+        },
+        "4": {
+          "ta": 0.48347457627118645,
+          "kcr": 0.839927903184276,
+          "frames_total": 2360,
+          "frames_tracked": 2353,
+          "frames_correct": 1141
+        }
+      }
+    },
+    "segment_0005": {
+      "tracking_accuracy": 0.5511224987798926,
+      "tracking_precision": 0.5511224987798926,
+      "tracking_recall": 0.5511224987798926,
+      "keypoint_coverage_rate": 0.905777452058141,
+      "total_frames": 2049,
+      "total_object_frames": 8196,
+      "tracked_object_frames": 8196,
+      "correct_object_frames": 4517,
+      "total_keypoints": 40935,
+      "covered_keypoints": 37078,
+      "per_object": {
+        "1": {
+          "ta": 0.9687652513421181,
+          "kcr": 0.9937285644292013,
+          "frames_total": 2049,
+          "frames_tracked": 2049,
+          "frames_correct": 1985
+        },
+        "2": {
+          "ta": 0.19472913616398244,
+          "kcr": 0.8362464603066107,
+          "frames_total": 2049,
+          "frames_tracked": 2049,
+          "frames_correct": 399
+        },
+        "3": {
+          "ta": 0.3216203025866276,
+          "kcr": 0.8639203436157751,
+          "frames_total": 2049,
+          "frames_tracked": 2049,
+          "frames_correct": 659
+        },
+        "4": {
+          "ta": 0.7193753050268423,
+          "kcr": 0.929526598340654,
+          "frames_total": 2049,
+          "frames_tracked": 2049,
+          "frames_correct": 1474
+        }
+      }
+    },
+    "segment_0006": {
+      "tracking_accuracy": 0.503898865784499,
+      "tracking_precision": 0.5039584071842136,
+      "tracking_recall": 0.503898865784499,
+      "keypoint_coverage_rate": 0.871158874469259,
+      "total_frames": 2116,
+      "total_object_frames": 8464,
+      "tracked_object_frames": 8463,
+      "correct_object_frames": 4265,
+      "total_keypoints": 41687,
+      "covered_keypoints": 36316,
+      "per_object": {
+        "1": {
+          "ta": 0.9560491493383743,
+          "kcr": 0.9901591895803183,
+          "frames_total": 2116,
+          "frames_tracked": 2116,
+          "frames_correct": 2023
+        },
+        "2": {
+          "ta": 0.15170132325141777,
+          "kcr": 0.8301512287334594,
+          "frames_total": 2116,
+          "frames_tracked": 2116,
+          "frames_correct": 321
+        },
+        "3": {
+          "ta": 0.4966918714555766,
+          "kcr": 0.897806768765362,
+          "frames_total": 2116,
+          "frames_tracked": 2116,
+          "frames_correct": 1051
+        },
+        "4": {
+          "ta": 0.4111531190926276,
+          "kcr": 0.7647579693034239,
+          "frames_total": 2116,
+          "frames_tracked": 2115,
+          "frames_correct": 870
+        }
+      }
+    },
+    "segment_0007": {
+      "tracking_accuracy": 0.3111747243426633,
+      "tracking_precision": 0.3375503162737205,
+      "tracking_recall": 0.3111747243426633,
+      "keypoint_coverage_rate": 0.7561206100830733,
+      "total_frames": 2358,
+      "total_object_frames": 9432,
+      "tracked_object_frames": 8695,
+      "correct_object_frames": 2935,
+      "total_keypoints": 45502,
+      "covered_keypoints": 34405,
+      "per_object": {
+        "1": {
+          "ta": 0.5623409669211196,
+          "kcr": 0.8982747832305354,
+          "frames_total": 2358,
+          "frames_tracked": 2358,
+          "frames_correct": 1326
+        },
+        "2": {
+          "ta": 0.14673452078032231,
+          "kcr": 0.7876923076923077,
+          "frames_total": 2358,
+          "frames_tracked": 2358,
+          "frames_correct": 346
+        },
+        "3": {
+          "ta": 0.23494486853265478,
+          "kcr": 0.6345503425548521,
+          "frames_total": 2358,
+          "frames_tracked": 1826,
+          "frames_correct": 554
+        },
+        "4": {
+          "ta": 0.3006785411365564,
+          "kcr": 0.7057921328040418,
+          "frames_total": 2358,
+          "frames_tracked": 2153,
+          "frames_correct": 709
+        }
+      }
+    },
+    "segment_0008": {
+      "tracking_accuracy": 0.6084618980832165,
+      "tracking_precision": 0.6084618980832165,
+      "tracking_recall": 0.6084618980832165,
+      "keypoint_coverage_rate": 0.9181911757825294,
+      "total_frames": 2139,
+      "total_object_frames": 8556,
+      "tracked_object_frames": 8556,
+      "correct_object_frames": 5206,
+      "total_keypoints": 42746,
+      "covered_keypoints": 39249,
+      "per_object": {
+        "1": {
+          "ta": 0.9317438055165965,
+          "kcr": 0.9862165963431786,
+          "frames_total": 2139,
+          "frames_tracked": 2139,
+          "frames_correct": 1993
+        },
+        "2": {
+          "ta": 0.30575035063113604,
+          "kcr": 0.8596015340005613,
+          "frames_total": 2139,
+          "frames_tracked": 2139,
+          "frames_correct": 654
+        },
+        "3": {
+          "ta": 0.43525011687704535,
+          "kcr": 0.8870500233754091,
+          "frames_total": 2139,
+          "frames_tracked": 2139,
+          "frames_correct": 931
+        },
+        "4": {
+          "ta": 0.7611033193080879,
+          "kcr": 0.9400654511453951,
+          "frames_total": 2139,
+          "frames_tracked": 2139,
+          "frames_correct": 1628
+        }
+      }
+    },
+    "segment_0009": {
+      "tracking_accuracy": 0.5366249420491424,
+      "tracking_precision": 0.536749362392766,
+      "tracking_recall": 0.5366249420491424,
+      "keypoint_coverage_rate": 0.8921015682634873,
+      "total_frames": 2157,
+      "total_object_frames": 8628,
+      "tracked_object_frames": 8626,
+      "correct_object_frames": 4630,
+      "total_keypoints": 42021,
+      "covered_keypoints": 37487,
+      "per_object": {
+        "1": {
+          "ta": 0.8516458043579045,
+          "kcr": 0.9567593948267448,
+          "frames_total": 2157,
+          "frames_tracked": 2157,
+          "frames_correct": 1837
+        },
+        "2": {
+          "ta": 0.34909596662030595,
+          "kcr": 0.8681482864880008,
+          "frames_total": 2157,
+          "frames_tracked": 2157,
+          "frames_correct": 753
+        },
+        "3": {
+          "ta": 0.37366713027352805,
+          "kcr": 0.8596892574587742,
+          "frames_total": 2157,
+          "frames_tracked": 2157,
+          "frames_correct": 806
+        },
+        "4": {
+          "ta": 0.5720908669448308,
+          "kcr": 0.885873676248109,
+          "frames_total": 2157,
+          "frames_tracked": 2155,
+          "frames_correct": 1234
+        }
+      }
+    },
+    "segment_0010": {
+      "tracking_accuracy": 0.39063190455148034,
+      "tracking_precision": 0.460956850475818,
+      "tracking_recall": 0.39063190455148034,
+      "keypoint_coverage_rate": 0.7418830435764281,
+      "total_frames": 2263,
+      "total_object_frames": 9052,
+      "tracked_object_frames": 7671,
+      "correct_object_frames": 3536,
+      "total_keypoints": 44290,
+      "covered_keypoints": 32858,
+      "per_object": {
+        "1": {
+          "ta": 0.7074679628811312,
+          "kcr": 0.9346309217774513,
+          "frames_total": 2263,
+          "frames_tracked": 2263,
+          "frames_correct": 1601
+        },
+        "2": {
+          "ta": 0.4273088820150243,
+          "kcr": 0.8721436827598471,
+          "frames_total": 2263,
+          "frames_tracked": 2263,
+          "frames_correct": 967
+        },
+        "3": {
+          "ta": 0.2487847989394609,
+          "kcr": 0.7270032339202299,
+          "frames_total": 2263,
+          "frames_tracked": 2011,
+          "frames_correct": 563
+        },
+        "4": {
+          "ta": 0.1789659743703049,
+          "kcr": 0.4334331609038933,
+          "frames_total": 2263,
+          "frames_tracked": 1134,
+          "frames_correct": 405
+        }
+      }
+    },
+    "segment_0011": {
+      "tracking_accuracy": 0.48933128024637046,
+      "tracking_precision": 0.4904100529100529,
+      "tracking_recall": 0.48933128024637046,
+      "keypoint_coverage_rate": 0.8756660344983292,
+      "total_frames": 2273,
+      "total_object_frames": 9092,
+      "tracked_object_frames": 9072,
+      "correct_object_frames": 4449,
+      "total_keypoints": 44292,
+      "covered_keypoints": 38785,
+      "per_object": {
+        "1": {
+          "ta": 0.6357237131544214,
+          "kcr": 0.9070731258058574,
+          "frames_total": 2273,
+          "frames_tracked": 2272,
+          "frames_correct": 1445
+        },
+        "2": {
+          "ta": 0.6634403871535416,
+          "kcr": 0.9155342392752465,
+          "frames_total": 2273,
+          "frames_tracked": 2273,
+          "frames_correct": 1508
+        },
+        "3": {
+          "ta": 0.26748790145182577,
+          "kcr": 0.8362245351837025,
+          "frames_total": 2273,
+          "frames_tracked": 2271,
+          "frames_correct": 608
+        },
+        "4": {
+          "ta": 0.3906731192256929,
+          "kcr": 0.8439729284799707,
+          "frames_total": 2273,
+          "frames_tracked": 2256,
+          "frames_correct": 888
+        }
+      }
+    },
+    "segment_0012": {
+      "tracking_accuracy": 0.29688796680497925,
+      "tracking_precision": 0.3626916740590546,
+      "tracking_recall": 0.29688796680497925,
+      "keypoint_coverage_rate": 0.6783267839120445,
+      "total_frames": 2410,
+      "total_object_frames": 9640,
+      "tracked_object_frames": 7891,
+      "correct_object_frames": 2862,
+      "total_keypoints": 46569,
+      "covered_keypoints": 31589,
+      "per_object": {
+        "1": {
+          "ta": 0.49294605809128633,
+          "kcr": 0.8598461402422849,
+          "frames_total": 2410,
+          "frames_tracked": 2361,
+          "frames_correct": 1188
+        },
+        "2": {
+          "ta": 0.34730290456431534,
+          "kcr": 0.7597375283923614,
+          "frames_total": 2410,
+          "frames_tracked": 2255,
+          "frames_correct": 837
+        },
+        "3": {
+          "ta": 0.15145228215767634,
+          "kcr": 0.6210589444825223,
+          "frames_total": 2410,
+          "frames_tracked": 1853,
+          "frames_correct": 365
+        },
+        "4": {
+          "ta": 0.195850622406639,
+          "kcr": 0.47730963165541407,
+          "frames_total": 2410,
+          "frames_tracked": 1422,
+          "frames_correct": 472
+        }
+      }
+    },
+    "segment_0013": {
+      "tracking_accuracy": 0.4661512745507731,
+      "tracking_precision": 0.46624869383490075,
+      "tracking_recall": 0.4661512745507731,
+      "keypoint_coverage_rate": 0.8839129507147429,
+      "total_frames": 2393,
+      "total_object_frames": 9572,
+      "tracked_object_frames": 9570,
+      "correct_object_frames": 4462,
+      "total_keypoints": 46870,
+      "covered_keypoints": 41429,
+      "per_object": {
+        "1": {
+          "ta": 0.8495612202256582,
+          "kcr": 0.9616755018684279,
+          "frames_total": 2393,
+          "frames_tracked": 2393,
+          "frames_correct": 2033
+        },
+        "2": {
+          "ta": 0.21771834517342248,
+          "kcr": 0.8420964640976344,
+          "frames_total": 2393,
+          "frames_tracked": 2393,
+          "frames_correct": 521
+        },
+        "3": {
+          "ta": 0.3953196824070205,
+          "kcr": 0.8699643039265681,
+          "frames_total": 2393,
+          "frames_tracked": 2393,
+          "frames_correct": 946
+        },
+        "4": {
+          "ta": 0.4020058503969912,
+          "kcr": 0.8641052088705519,
+          "frames_total": 2393,
+          "frames_tracked": 2391,
+          "frames_correct": 962
+        }
+      }
+    },
+    "segment_0014": {
+      "tracking_accuracy": 0.5194350042480883,
+      "tracking_precision": 0.5607658793854621,
+      "tracking_recall": 0.5194350042480883,
+      "keypoint_coverage_rate": 0.7784166106181251,
+      "total_frames": 2354,
+      "total_object_frames": 9416,
+      "tracked_object_frames": 8722,
+      "correct_object_frames": 4891,
+      "total_keypoints": 46091,
+      "covered_keypoints": 35878,
+      "per_object": {
+        "1": {
+          "ta": 0.8853016142735769,
+          "kcr": 0.9698142414860681,
+          "frames_total": 2354,
+          "frames_tracked": 2353,
+          "frames_correct": 2084
+        },
+        "2": {
+          "ta": 0.37128292268479185,
+          "kcr": 0.8662059188374978,
+          "frames_total": 2354,
+          "frames_tracked": 2354,
+          "frames_correct": 874
+        },
+        "3": {
+          "ta": 0.5237892948173322,
+          "kcr": 0.8933425677430525,
+          "frames_total": 2354,
+          "frames_tracked": 2354,
+          "frames_correct": 1233
+        },
+        "4": {
+          "ta": 0.2973661852166525,
+          "kcr": 0.3875795630483399,
+          "frames_total": 2354,
+          "frames_tracked": 1661,
+          "frames_correct": 700
+        }
+      }
+    },
+    "segment_0015": {
+      "tracking_accuracy": 0.37317017383348583,
+      "tracking_precision": 0.4975602317779811,
+      "tracking_recall": 0.37317017383348583,
+      "keypoint_coverage_rate": 0.6708288931103183,
+      "total_frames": 2186,
+      "total_object_frames": 8744,
+      "tracked_object_frames": 6558,
+      "correct_object_frames": 3263,
+      "total_keypoints": 43166,
+      "covered_keypoints": 28957,
+      "per_object": {
+        "1": {
+          "ta": 0.8906678865507777,
+          "kcr": 0.9772386661671038,
+          "frames_total": 2186,
+          "frames_tracked": 2185,
+          "frames_correct": 1947
+        },
+        "2": {
+          "ta": 0.39752973467520586,
+          "kcr": 0.8749883471613685,
+          "frames_total": 2186,
+          "frames_tracked": 2186,
+          "frames_correct": 869
+        },
+        "3": {
+          "ta": 0.20448307410795974,
+          "kcr": 0.8376123234916559,
+          "frames_total": 2186,
+          "frames_tracked": 2186,
+          "frames_correct": 447
+        },
+        "4": {
+          "ta": 0.0,
+          "kcr": 0.00027631942525559546,
+          "frames_total": 2186,
+          "frames_tracked": 1,
+          "frames_correct": 0
+        }
+      }
+    },
+    "segment_0016": {
+      "tracking_accuracy": 0.42653061224489797,
+      "tracking_precision": 0.5687074829931973,
+      "tracking_recall": 0.42653061224489797,
+      "keypoint_coverage_rate": 0.673401773215119,
+      "total_frames": 2205,
+      "total_object_frames": 8820,
+      "tracked_object_frames": 6615,
+      "correct_object_frames": 3762,
+      "total_keypoints": 42860,
+      "covered_keypoints": 28862,
+      "per_object": {
+        "1": {
+          "ta": 0.9328798185941043,
+          "kcr": 0.9850512134354527,
+          "frames_total": 2205,
+          "frames_tracked": 2198,
+          "frames_correct": 2057
+        },
+        "2": {
+          "ta": 0.33242630385487526,
+          "kcr": 0.8264478764478764,
+          "frames_total": 2205,
+          "frames_tracked": 2205,
+          "frames_correct": 733
+        },
+        "3": {
+          "ta": 0.44081632653061226,
+          "kcr": 0.8854272283159739,
+          "frames_total": 2205,
+          "frames_tracked": 2204,
+          "frames_correct": 972
+        },
+        "4": {
+          "ta": 0.0,
+          "kcr": 0.0017569816904013317,
+          "frames_total": 2205,
+          "frames_tracked": 8,
+          "frames_correct": 0
+        }
+      }
+    },
+    "segment_0017": {
+      "tracking_accuracy": 0.43985042735042734,
+      "tracking_precision": 0.4535639528478572,
+      "tracking_recall": 0.43985042735042734,
+      "keypoint_coverage_rate": 0.7343391058490899,
+      "total_frames": 2340,
+      "total_object_frames": 9360,
+      "tracked_object_frames": 9077,
+      "correct_object_frames": 4117,
+      "total_keypoints": 45272,
+      "covered_keypoints": 33245,
+      "per_object": {
+        "1": {
+          "ta": 0.8196581196581196,
+          "kcr": 0.9598951507208388,
+          "frames_total": 2340,
+          "frames_tracked": 2340,
+          "frames_correct": 1918
+        },
+        "2": {
+          "ta": 0.25213675213675213,
+          "kcr": 0.8477812177502579,
+          "frames_total": 2340,
+          "frames_tracked": 2340,
+          "frames_correct": 590
+        },
+        "3": {
+          "ta": 0.5568376068376069,
+          "kcr": 0.8912583877194595,
+          "frames_total": 2340,
+          "frames_tracked": 2340,
+          "frames_correct": 1303
+        },
+        "4": {
+          "ta": 0.13076923076923078,
+          "kcr": 0.23895759717314488,
+          "frames_total": 2340,
+          "frames_tracked": 2057,
+          "frames_correct": 306
+        }
+      }
+    },
+    "segment_0018": {
+      "tracking_accuracy": 0.439328743545611,
+      "tracking_precision": 0.4411796478340715,
+      "tracking_recall": 0.439328743545611,
+      "keypoint_coverage_rate": 0.8609176340519624,
+      "total_frames": 2324,
+      "total_object_frames": 9296,
+      "tracked_object_frames": 9257,
+      "correct_object_frames": 4084,
+      "total_keypoints": 45225,
+      "covered_keypoints": 38935,
+      "per_object": {
+        "1": {
+          "ta": 0.7749569707401033,
+          "kcr": 0.9495192307692307,
+          "frames_total": 2324,
+          "frames_tracked": 2324,
+          "frames_correct": 1801
+        },
+        "2": {
+          "ta": 0.2921686746987952,
+          "kcr": 0.8492637448810665,
+          "frames_total": 2324,
+          "frames_tracked": 2324,
+          "frames_correct": 679
+        },
+        "3": {
+          "ta": 0.4281411359724613,
+          "kcr": 0.8746383799421408,
+          "frames_total": 2324,
+          "frames_tracked": 2324,
+          "frames_correct": 995
+        },
+        "4": {
+          "ta": 0.2620481927710843,
+          "kcr": 0.7692861643712305,
+          "frames_total": 2324,
+          "frames_tracked": 2285,
+          "frames_correct": 609
+        }
+      }
+    },
+    "segment_0019": {
+      "tracking_accuracy": 0.5053376906318083,
+      "tracking_precision": 0.508105147864184,
+      "tracking_recall": 0.5053376906318083,
+      "keypoint_coverage_rate": 0.8677636705321539,
+      "total_frames": 2295,
+      "total_object_frames": 9180,
+      "tracked_object_frames": 9130,
+      "correct_object_frames": 4639,
+      "total_keypoints": 43634,
+      "covered_keypoints": 37864,
+      "per_object": {
+        "1": {
+          "ta": 0.910239651416122,
+          "kcr": 0.9770944741532976,
+          "frames_total": 2295,
+          "frames_tracked": 2295,
+          "frames_correct": 2089
+        },
+        "2": {
+          "ta": 0.27058823529411763,
+          "kcr": 0.8511546840958606,
+          "frames_total": 2295,
+          "frames_tracked": 2295,
+          "frames_correct": 621
+        },
+        "3": {
+          "ta": 0.4300653594771242,
+          "kcr": 0.8566648580213421,
+          "frames_total": 2295,
+          "frames_tracked": 2294,
+          "frames_correct": 987
+        },
+        "4": {
+          "ta": 0.41045751633986927,
+          "kcr": 0.7753263839692339,
+          "frames_total": 2295,
+          "frames_tracked": 2246,
+          "frames_correct": 942
+        }
+      }
+    }
+  }
+}

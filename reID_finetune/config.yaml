@@ -1,0 +1,95 @@
+# ReID Finetune Configuration
+# Unified configuration for data extraction, training, and evaluation
+
+# Data source paths
+data:
+  results_root: "results"  # SAM2 tracking results directory
+  video_root: "4_fish_data"  # Video files directory
+  annotation_pattern: "sam2_*_segment_*.csv"  # Pattern to match SAM2 CSV files (prefers sam2_yolo_restart > sam2_pure)
+
+# Data extraction configuration
+data_extraction:
+  output_dir: "reID_finetune/datasets/extracted"
+  # Background filtering (same as YOLO data generation)
+  background_threshold: 50  # Grayscale threshold: pixels < 50 are foreground (fish)
+  # Image processing
+  crop_size: [128, 128]  # Resize extracted fish images to this size
+  min_mask_area: 50  # Minimum mask area to keep a sample (reduced from 100)
+  # Sampling strategy
+  sampling_strategy: "all"  # Options: "all", "stride", "hard_case"
+  stride: 1  # Frame sampling stride (if strategy="stride")
+  max_samples_per_identity: 0  # Maximum samples per identity (0 = unlimited)
+  # Train/val split
+  split_method: "by_segment"  # Options: "by_segment", "by_ratio"
+  val_segments: 3  # Last N segments as validation (if method=by_segment)
+  val_ratio: 0.1  # Validation ratio (if method=by_ratio)
+
+# Training configuration
+training:
+  # Model architecture
+  backbone: "resnet50"  # Options: "resnet18", "resnet50", "resnet101"
+  feature_dim: 256  # Feature dimension (128, 256, 512)
+  pretrained: true  # Use ImageNet pretrained weights
+  
+  # Training parameters
+  epochs: 50
+  batch_size: 32
+  num_workers: 8
+  device: "0"  # GPU device ID
+  
+  # Loss function
+  loss_type: "triplet"  # Options: "triplet", "contrastive", "triplet_id" (triplet + ID loss)
+  margin: 0.3  # Triplet loss margin
+  id_loss_weight: 0.5  # Weight for ID classification loss (if loss_type="triplet_id")
+  
+  # Hard negative mining
+  hard_negative_mining: true  # Enable hard negative mining
+  hard_negative_ratio: 0.5  # Ratio of hard negatives in batch
+  
+  # Optimization
+  optimizer: "adam"  # Options: "adam", "sgd"
+  lr: 0.0001  # Initial learning rate
+  weight_decay: 0.0005
+  lr_scheduler: "cosine"  # Options: "cosine", "step", "plateau"
+  warmup_epochs: 5  # Warmup epochs
+  warmup_lr: 0.00001  # Warmup learning rate
+  
+  # Data augmentation
+  augment: true
+  hflip: 0.5  # Horizontal flip probability
+  color_jitter: 0.4  # Color jitter strength
+  blur: 0.1  # Gaussian blur probability
+  rotation: 15.0  # Rotation range (degrees)
+  scale: [0.8, 1.2]  # Scale range
+  
+  # Training settings
+  save_best: true  # Save best model based on validation loss
+  save_period: 10  # Save checkpoint every N epochs
+  resume_from: null  # Path to checkpoint for resuming training
+  project: "reID_finetune/runs/train"
+  name: "reid_model"
+
+# Evaluation configuration
+evaluation:
+  # Models to evaluate
+  models:
+    - name: "pretrained"
+      path: null  # Path to pretrained model (if available)
+    - name: "trained"
+      path: "reID_finetune/runs/train/reid_model/best_model.pth"
+  
+  # Test data
+  test_data: "reID_finetune/datasets/extracted"  # Use validation set for testing
+  test_segments: null  # Specific segments to test (null = use validation set)
+  
+  # Evaluation metrics
+  metrics:
+    - "rank1"  # Rank-1 accuracy
+    - "rank5"  # Rank-5 accuracy
+    - "mAP"  # Mean Average Precision
+    - "cmc"  # Cumulative Matching Characteristics
+  
+  # Output
+  output_dir: "reID_finetune/runs/evaluation"
+  save_visualizations: true  # Save visualization of retrieval results
+

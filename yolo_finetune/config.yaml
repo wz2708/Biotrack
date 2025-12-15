@@ -1,0 +1,108 @@
+# YOLO Finetune Configuration
+# Unified configuration for data generation and training
+
+# Data source paths
+data:
+  video_root: "yolo_finetune/4_fish_data"  # Root directory for video segments
+  annotation_root: "yolo_finetune/results"  # Root directory for annotation CSVs
+  annotation_pattern: "sam2_pure_*.csv"  # Pattern to match annotation files
+
+# Original data generation configuration
+original_data:
+  output_dir: "yolo_finetune/datasets/original"
+  sampling:
+    strategy: "stride"  # Options: "stride", "hard_case", "all", "combined"
+    stride: 25  # Frame sampling stride (if strategy="stride")
+    hard_case_iou: 0.80  # IoU threshold for hard case detection
+    max_per_segment: 200  # Maximum frames per segment
+  validation:
+    min_bbox_area: 100  # Minimum bbox area to keep
+    check_bbox_bounds: true  # Validate bbox is within image bounds
+  split:
+    method: "by_segment"  # Options: "by_segment", "by_ratio"
+    val_segments: 3  # Last N segments as validation (if method=by_segment)
+    val_ratio: 0.1  # Validation ratio (if method=by_ratio)
+
+# Occlusion data generation configuration
+occlusion_data:
+  output_dir: "yolo_finetune/datasets/occlusion"
+  source_root: "yolo_finetune/4_fish_data"  # Source videos for occlusion generation
+  annotation_root: "yolo_finetune/results"  # Source annotations
+  samples_per_segment: 500  # Number of occlusion samples per segment
+  min_overlap: 0.3  # Minimum IoU for occlusion
+  max_overlap: 0.9  # Maximum IoU to avoid duplicate labels
+  background_threshold: 50  # Grayscale threshold for foreground (same as YOLO)
+
+# Dataset merging configuration
+merge:
+  output_dir: "yolo_finetune/datasets/combined"
+  datasets:
+    - path: "yolo_finetune/datasets/original"
+      weight: 1.0
+    - path: "yolo_finetune/datasets/occlusion"
+      weight: 1.0
+
+# Training configuration
+training:
+  base_model: "yolo_finetune/yolov10x.pt"  # Base model for training
+  resume_from: null  # Path to checkpoint for resuming training
+  
+  data: "yolo_finetune/datasets/original/dataset.yaml"
+  imgsz: 832  # Input image size (must be multiple of 32)
+  epochs: 200  # Increased for better convergence
+  batch: -1  # Auto-detect batch size (-1) or specify number
+  workers: 8  # Increased for better data loading performance
+  device: 0  # GPU device ID
+  
+  # Optimization
+  amp: true  # Mixed precision training
+  lr0: 0.01  # Initial learning rate (higher for finetuning from pretrained)
+  lrf: 0.01  # Final learning rate factor (cosine decay to 1% of lr0)
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3  # Warmup epochs for stable training start
+  warmup_momentum: 0.8  # Lower momentum during warmup
+  warmup_bias_lr: 0.1  # Higher bias learning rate during warmup
+  
+  # Learning rate scheduler
+  cos_lr: false  # Use cosine learning rate schedule (better than linear)
+  
+  # Augmentation (optimized for fish detection)
+  augment: true
+  hsv_h: 0.0  # Slight hue variation (fish color can vary)
+  hsv_s: 0.0  # Saturation augmentation (water clarity variation)
+  hsv_v: 0.0  # Value/brightness augmentation (lighting variation)
+  mosaic: 0.5  # Increased mosaic probability (helps with occlusion)
+  mixup: 0.0  # Slight mixup for regularization
+  copy_paste: 0.0  # Copy-paste augmentation (helps with occlusion scenarios)
+  degrees: 5.0  # Increased rotation (fish can be at various angles)
+  translate: 0.05  # Translation augmentation
+  scale: 0.2  # Scale augmentation (fish size variation)
+  shear: 2.0  # Shear augmentation
+  perspective: 0.0001  # Minimal perspective (fish are mostly planar)
+  flipud: 0.0  # No vertical flip (fish orientation matters)
+  fliplr: 0.5  # Horizontal flip
+  
+  # Advanced augmentation
+  erasing: 0.4  # Random erasing probability
+  
+  # Training settings
+  patience: 20  # Early stopping patience
+  rect: true  # Rectangular training (more efficient)
+  close_mosaic: 10  # Disable mosaic in last N epochs for better final performance
+  project: "yolo_finetune/runs/train"
+  name: "original_data"
+  verbose: true # Set to true to show batch training progress
+
+# Evaluation configuration
+evaluation:
+  models:
+    - name: "original_data"
+      path: "yolo_finetune/runs/train/original_data/weights/best.pt"
+    - name: "occlusion_data"
+      path: "yolo_finetune/runs/train/yolo_occlusion_v10x/weights/best.pt"
+  test_data: "yolo_finetune/datasets/original"  # Test dataset
+  output_dir: "yolo_finetune/runs/evaluation"
+  conf_threshold: 0.25
+  iou_threshold: 0.45
+

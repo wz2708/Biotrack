@@ -1,0 +1,58 @@
+# YOLO Tracking Configuration for Fish Tracking
+
+# YOLO Detector Configuration
+detector:
+  model_path: "yolo_finetune/runs/train/yolo_occlusion_v10x/weights/best.pt"
+  conf_thresh: 0.20
+  iou_thresh: 0.5
+  imgsz: 832
+  device: "0"
+
+# Tracker Configuration
+# Three tracker types: basic (recommended), original (with ReID), advanced (full-featured)
+tracker:
+  high_conf_thresh: 0.3
+  low_conf_thresh: 0.1
+  match_thresh_high: 0.7
+  match_thresh_low: 0.1
+  max_distance: 50.0  # Hard distance limit for matching
+  area_weight: 0.6  # Area matching weight (60%)
+  area_tolerance: 0.4  # Area tolerance for matching
+  
+  # Advanced tracker options (only for 'advanced' tracker type)
+  enable_id_lock: false  # Lock track ID after N hits
+  lock_after_hits: 3
+  enable_spatial_constraint: false  # Prevent ID swaps between distant tracks
+  enable_det_dedup: false  # Deduplicate detections before tracking
+  enable_overlap_separation: false  # Force separation when tracks overlap too long
+
+# ReID Configuration (optional, for 'original' and 'advanced' tracker types)
+reid:
+  enable: false  # Enable ReID features
+  model_path: null  # Path to trained ReID model (for 'original' tracker)
+  weight: 0.2  # ReID weight in cost calculation (0.0-1.0)
+  enable_color_hist: false  # Enable color histogram ReID (for 'advanced' tracker)
+
+# Visualization Configuration
+visualizer:
+  num_colors: 100
+  line_thickness: 2
+  font_scale: 0.6
+  show_confidence: true
+  show_track_id: true
+  trail_length: 30
+
+# Pipeline Configuration
+pipeline:
+  save_results: true
+  save_video: true
+  save_trajectories: true
+  display: false
+  display_scale: 0.5
+
+# Output Configuration
+output:
+  output_dir: "./outputs"
+  create_trajectory_map: true
+  trajectory_map_background_frame: 0
+
