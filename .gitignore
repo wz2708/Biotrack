@@ -17,3 +17,7 @@ sam2/
 sam3/
 yolo_tracking_backup/
 clean_scripts_backup/
+reID_finetune/datasets/
+reID_finetune/runs/
+yolo_finetune/datasets/
+yolo_finetune/runs/
